@@ -300,6 +300,8 @@ Exisiting infrastructure will motivate people to upload their data - but also th
 
 exiting tools - pros and cons
 
+
+
 Over lunch - think about names. Branding is important - need to make sure it’s explicitly community wide   
 SIMPLE archive of directly imaged planets and BDs   
 Substellar and IMaged PLanet Explorer.   
