@@ -36,47 +36,50 @@ June 30, 2020
 
 Attendees: Kelle and David
 
-Followed up on emails from last week, invited more people to this event.
-Made a bunch of issues, made a new milestone.
-Priority for next week is the Sources table (#7)
-After that, we can start making data integrity tests (#9)! :) 
-Kelle wants to load database into SQLite Browser and design the tests from there.
+Followed up on emails from last week, invited more people to this event.  
+Made a bunch of issues, made a new milestone.   
+Priority for next week is the Sources table (#7).  
+After that, we can start making data integrity tests (#9)! :)   
+Kelle wants to load database into SQLite Browser and design the tests from there.   
 
 
 June 23, 2020
 
 Attendees: Kelle and David
 
-Merged PR#2 for SIMPLE with example scripts and demos. https://github.com/kelle/SIMPLE/pull/2
-Code now in astrodbkit2
-Used astropy cookiecutter to make repo
-Relies on sqlalchemy
-Kelle Actions
-Make milestones in SIMPLE repo
-Send emails
-New standing meeting/co-working on Tuesdays at 3-5pm ET.
+Merged PR#2 for SIMPLE with example scripts and demos. https://github.com/kelle/SIMPLE/pull/2  
+Code now in astrodbkit2.  
+Used astropy cookiecutter to make repo.  
+Relies on sqlalchemy.  
+Kelle Actions.  
+Make milestones in SIMPLE repo.  
+Send emails.  
+New standing meeting/co-working on Tuesdays at 3-5pm ET.   
 
 June 9, 2020
 
 Attendees: Kelle and David
 
-David’s Scope:
-Finalize the Schema:
-Need to prototype and design the database before scoping out the service side requirements too much.
-Remove obsCore and other complexities.
-Do we want to actually ingest photometry or do live queries + caching? 
-Easier to store subset of the data we need. Live queries takes more resources.
-Want to do the curation of mismatches ahead of time.
-Our database is not big enough to warrant this.
-DECISION: INGEST PHOTOMETRY
-Add UCD column to properly define the measurements? 
-Allow export/import all of the data as a JSON file. The direction the multi-mission databases have taken (using XML, but still). Makes data migration easy. 
-Core API - modifying astrodbkit to work with the new database.
-Demo scripts for single measurement and batch measurement ingest.
-Load example data from BDNYC database to test drive.
-Could use Best big parallax paper as a case input.
+David’s Scope:   
+Finalize the Schema:   
+Need to prototype and design the database before scoping out the service side requirements too much.   
+Remove obsCore and other complexities.   
+Do we want to actually ingest photometry or do live queries + caching?    
+Easier to store subset of the data we need. Live queries takes more resources.   
+Want to do the curation of mismatches ahead of time.   
+Our database is not big enough to warrant this.   
 
-NEED TO FIND SOMEONE ELSE TO HELP PUT TOGETHER THE WEBSITE.
+DECISION: INGEST PHOTOMETRY.  
+Add UCD column to properly define the measurements?   
+Allow export/import all of the data as a JSON file. The direction the multi-mission databases have taken (using XML, but still). Makes data migration easy.   
+Core API - modifying astrodbkit to work with the new database.   
+Demo scripts for single measurement and batch measurement ingest.   
+Load example data from BDNYC database to test drive.   
+Could use Best big parallax paper as a case input.   
+
+
+NEED TO FIND SOMEONE ELSE TO HELP PUT TOGETHER THE WEBSITE.  
+
 
 Phase 0 - initial implementation of sqlalchemy and JSON 
 Milestone 0: new version of astrodbkit
