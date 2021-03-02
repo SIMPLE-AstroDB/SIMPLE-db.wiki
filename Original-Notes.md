@@ -301,7 +301,9 @@ Exisiting infrastructure will motivate people to upload their data - but also th
 
 exiting tools - pros and cons
 
+![](https://github.com/SIMPLE-AstroDB/SIMPLE-db/raw/main/documentation/figures/blackboard1.png)
 
+![](https://github.com/SIMPLE-AstroDB/SIMPLE-db/raw/main/documentation/figures/blackboard2.png)
 
 Over lunch - think about names. Branding is important - need to make sure it’s explicitly community wide   
 SIMPLE archive of directly imaged planets and BDs   
