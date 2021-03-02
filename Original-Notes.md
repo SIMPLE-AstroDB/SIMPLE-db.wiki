@@ -4,7 +4,7 @@ Discussion group: https://groups.google.com/forum/#!forum/simple-archive
 Github repo for database: https://github.com/kelle/SIMPLE
 Github repo for software: https://github.com/dr-rodriguez/astrodbkit2
 
-July 28 
+## July 28 
 
 Attendees: Kelle, David, Will Cooper, 
 
@@ -17,7 +17,7 @@ Php vs flask?
 Will is going to look into PHP vs Flask vs Django (#18)
 UI design - eventually we could ask Jen Coddler
 
-July 21 
+## July 21 
 
 Attendees: Kelle, David, Will Cooper, Niall Whiteford
 
@@ -32,7 +32,7 @@ Attendees: Kelle, David, Will Cooper, Niall Whiteford
 Update to environment with new pypi command (#34)
 And two PRs with data integrity tests (#35, #36)
 
-June 30, 2020
+## June 30, 2020
 
 Attendees: Kelle and David
 
@@ -43,7 +43,7 @@ After that, we can start making data integrity tests (#9)! :)
 Kelle wants to load database into SQLite Browser and design the tests from there.   
 
 
-June 23, 2020
+## June 23, 2020
 
 Attendees: Kelle and David
 
@@ -56,7 +56,7 @@ Make milestones in SIMPLE repo.
 Send emails.  
 New standing meeting/co-working on Tuesdays at 3-5pm ET.   
 
-June 9, 2020
+## June 9, 2020
 
 Attendees: Kelle and David
 
@@ -80,31 +80,30 @@ Could use Best big parallax paper as a case input.
 
 NEED TO FIND SOMEONE ELSE TO HELP PUT TOGETHER THE WEBSITE.  
 
+Phase 0 - initial implementation of sqlalchemy and JSON   
+Milestone 0: new version of astrodbkit     
+Phase 1 - Photomotery.    
+Milestone: Ingest existing BDNYC photomotery and add Gaia photometry.   
+Phase 2 - Kinematics and Astrometry   
+	Milestone: Ingest existing BDNYC data and add Best parallaxes and Gaia astrometry   
+Phase 3 - Spectra   
+	Milestone: Ingest existing BDNYC spectra and add <something>   
+Phase 4 - Images   
+	Milestone: Ingest <some AO data set.>   
 
-Phase 0 - initial implementation of sqlalchemy and JSON 
-Milestone 0: new version of astrodbkit
-Phase 1 - Photomotery. 
-Milestone: Ingest existing BDNYC photomotery and add Gaia photometry.
-Phase 2 - Kinematics and Astrometry
-	Milestone: Ingest existing BDNYC data and add Best parallaxes and Gaia astrometry
-Phase 3 - Spectra
-	Milestone: Ingest existing BDNYC spectra and add <something>
-Phase 4 - Images
-	Milestone: Ingest <some AO data set.>
-
-Milestone: Web interface
+Milestone: Web interface   
 
 Actions:
-Kelle wants to email the list about Phase 1-4 plan.  
-Maybe try to have a Check-in/discussion meeting on week of June 22 to discuss and add more Milestones.   
-Discuss who might take the lead on web implementation - https://github.com/kelle/SIMPLE/issues/3.  
-David needs to block out half-days for this work.   
-Will make updated schema for Phase 1.   
-Will use Phase 1 schema to start writing astrodbkit2.  
-Next meeting/co-working 3-5pm on June 23.   
+Kelle wants to email the list about Phase 1-4 plan.     
+Maybe try to have a Check-in/discussion meeting on week of June 22 to discuss and add more Milestones.      
+Discuss who might take the lead on web implementation - https://github.com/kelle/SIMPLE/issues/3.     
+David needs to block out half-days for this work.      
+Will make updated schema for Phase 1.      
+Will use Phase 1 schema to start writing astrodbkit2.     
+Next meeting/co-working 3-5pm on June 23.      
 
 
-March 13, 2020
+## March 13, 2020
 
 Expected Attendees: Kelle Cruz, David Rodriguez, Amelia Bayo, Julien Rameau, Angelle Tanner, Ricky Smart, Jackie Faherty, Will Cooper, Victor, Clémence Fontanive, Denise Stephens, Kora Muzic, Janis Hagelberg 
 
@@ -140,10 +139,10 @@ https://docs.google.com/spreadsheets/d/1oOHlD_JwcaXcPKr4pP23DEC9sMhJit7m3d-Hj6Bv
 
 GUCDS - https://gucds.inaf.it/gucds/ 
 
-Note: in development, the table and spectra will have errors, please do not use any of this for scientific purposes. Some of the spectra are also unpublished so the download capability has been turned off for now.
-From the above page you can do searches using WHERE and/or specific shortnames. For example put J2130-0845 in the box with the “J” and hit submit. Then click on the magnifying glass to get page of spectra with some tools to play with there. J2130-0845 is a good one of multiple spectra. Can click on file names to view meta data as well from that spectra viewing page/ deselect them or add an optical template. Some bokeh interactivity has been built in (sliders, clicking on the legend, etc). 
+Note: in development, the table and spectra will have errors, please do not use any of this for scientific purposes. Some of the spectra are also unpublished so the download capability has been turned off for now.   
+From the above page you can do searches using WHERE and/or specific shortnames. For example put J2130-0845 in the box with the “J” and hit submit. Then click on the magnifying glass to get page of spectra with some tools to play with there. J2130-0845 is a good one of multiple spectra. Can click on file names to view meta data as well from that spectra viewing page/ deselect them or add an optical template. Some bokeh interactivity has been built in (sliders, clicking on the legend, etc).    
 You can change the reference catalog being plotted on the Aladin lite interface using the reference catalog in the pull down list. 
-Contact w.cooper@herts.ac.uk if it’s not clear 
+Contact w.cooper@herts.ac.uk if it’s not clear    
  
 Species - https://species.readthedocs.io/
 
@@ -182,35 +181,27 @@ NASA Exoplanet archive for directly imaged planets [Link]
 * Plots of tabulated data (e.g. CDMs)
  
 Starchive currently covers most of these use cases. Free free to look at the google doc. I talk about how I can implement a BD version.
-	
- 
- 
- 
- 
- 
- 
 
-
-Feb 20, 2020
+## Feb 20, 2020
 Attendees: Kelle Cruz, David Rodriguez
 
 Stick with SQL (SQLLite?) Postgres?
 
-store data as JSON
-This would encapsulate all data into a single file for ease of transport across services (eg, commits to master)
-Astrodbkit would need updates to serialize JSON to/from the database
+store data as JSON   
+This would encapsulate all data into a single file for ease of transport across services (eg, commits to master)   
+Astrodbkit would need updates to serialize JSON to/from the database   
 
 Code Development in astrodbkit will be needed.
 
-SIMPLE = database for low mass stars and directly imaged planets
-SIMPLE archive of directly imaged planets and BDs
-Substellar and IMaged PLanet Explorer.
-“A Simple archive of complex objects.”
+SIMPLE = database for low mass stars and directly imaged planets   
+SIMPLE archive of directly imaged planets and BDs   
+Substellar and IMaged PLanet Explorer.   
+“A Simple archive of complex objects.”   
 
 Le could stand for Leiden? 
 
-COM - metadata 
-OBSCORE 
+COM - metadata    
+OBSCORE    
 
 Clean - start fresh.
 
@@ -233,8 +224,7 @@ Next meeting. Fridays good for David. Aiming for this Mar 13 or Mar 20 at 10 ET.
 
 How about a poster for Cool Stars? David et al. will make poster but Kelle will present.
 
-Feb 12, 2020 - Unconference Meeting in Leiden
-
+## Feb 12, 2020 - Unconference Meeting in Leiden
 
 present - Victor, Clem, Amelia, Kora, Steve, Elisabeth, Kelle
 
@@ -247,31 +237,29 @@ Janis Hagelberg <Janis.Hagelberg@unige.ch>,
 Víctor Almendros <valmendros@sim.ul.pt>,
 Niall Whiteford <niallw@roe.ac.uk>
 
-
-
 We’re going to primarily just focus on data access
 
-The way vizier ingests data is based on how you publish the data -- we may want to e.g. allow unpublished data to be added
-Vizier doesn’t have standard column names - SpType vs SpT, etc - do we want to have standards for this? 
-There is a list of approved descriptors - we could have a list of UCD descriptors that we recommend include.
-HARD to maintain and we need something that can be maintained for years -- BDNYC has a collaborative workflow designed for their database. But still needs someone to curate, merge pull requests, etc.
-Amelia notes that one also needs someone contactable/a help desk of some sort
-Kelle suggests there are two things - database that can be contributed to plus also a metadata standard that means people can make their own databases that talk to this one
-Is this for science ready data or also earlier data products? - raw or published data
-BDNYC metadata is in fields in a database. Dictionaries for allowed entries in different fields? 
-Tabular/Non-tabular data; images/spectra. Non-tabular data cannot have standards imposed
-We are NOT making MAST, we’re making something much smaller/easier - quick and dirty. If a grad student is leaving astronomy and wants to dump 100 spectra first we should have a simple mechanism to ingest that - better to have data that’s too easy to ingest than too hard to ingest
-We want low barrier to entry - but that requires some marking of what things a user should choose to trust - perhaps there needs to be some quality criterion, which can have some user input. Collaborative quality flags. e.g. for spectra - important to know if it’s flux calibrated  or not, and if it’s normalized to something.
-specutils is now an active area of funded development in astropy - we should be careful to ? 
-if i am a grad student leaving the field, what do i have to upload. need a validator of some sort? 
-data files
-ascii file w/ metadata
-minimum requirements but with flexibility 
-ability to submit an object without all of the spectral data, so that a third party can at least note that an object exists
-same object ID
-out of the scope of this work for now - time series data
-out of the scope of this work for now - x  vs y / deeper analysis
-VOSA automatically generates a bibtex file from citation information - no excuse not to cite the correct tool
+The way vizier ingests data is based on how you publish the data -- we may want to e.g. allow unpublished data to be added   
+Vizier doesn’t have standard column names - SpType vs SpT, etc - do we want to have standards for this?    
+There is a list of approved descriptors - we could have a list of UCD descriptors that we recommend include.   
+HARD to maintain and we need something that can be maintained for years -- BDNYC has a collaborative workflow designed for their database.    But still needs someone to curate, merge pull requests, etc.   
+Amelia notes that one also needs someone contactable/a help desk of some sort   
+Kelle suggests there are two things - database that can be contributed to plus also a metadata standard that means people can make their own databases that talk to this one   
+Is this for science ready data or also earlier data products? - raw or published data   
+BDNYC metadata is in fields in a database. Dictionaries for allowed entries in different fields?    
+Tabular/Non-tabular data; images/spectra. Non-tabular data cannot have standards imposed   
+We are NOT making MAST, we’re making something much smaller/easier - quick and dirty. If a grad student is leaving astronomy and wants to dump 100 spectra first we should have a simple mechanism to ingest that - better to have data that’s too easy to ingest than too hard to ingest   
+We want low barrier to entry - but that requires some marking of what things a user should choose to trust - perhaps there needs to be some quality criterion, which can have some user input. Collaborative quality flags. e.g. for spectra - important to know if it’s flux calibrated  or not, and if it’s normalized to something.   
+specutils is now an active area of funded development in astropy - we should be careful to ?    
+if i am a grad student leaving the field, what do i have to upload. need a validator of some sort?    
+data files   
+ascii file w/ metadata   
+minimum requirements but with flexibility    
+ability to submit an object without all of the spectral data, so that a third party can at least note that an object exists   
+same object ID   
+out of the scope of this work for now - time series data   
+out of the scope of this work for now - x  vs y / deeper analysis   
+VOSA automatically generates a bibtex file from citation information - no excuse not to cite the correct tool   
 
 NEXT - top three use case scenarios -- what three science cases do we want to enable.
 
@@ -291,20 +279,20 @@ BUT needs clear guidelines of what we’re focussing on persuading people to inc
 stand alone BDs vs exoplanets with host stars vs late type binaries - BDNYC database has a field which is a list of companion object IDs. But priority isn’t multiple systems.
 web vs api oriented? - Kelle says API oriented because that allows both - web interface is a front end for a background API.
 
-Where can non-tabular data live? It needs to be in a proper archive, that’s not an amazon webserver which has no promise of futureproofing. BDNYC currently in a mix of amazon webserver/CUNYcommons. Amelia mentioned that you need a level of security if people are allowed to upload data. Need permalinks to the data, which is a difficult problem. Perhaps the best solution is to go through the astronomy datacenters - MAST/Vizier? Doesn’t need to be a uniform solution as long as things are being stored somewhere - but we can begin to establish the connections with the databases. This is an unsolved problem that we should continue to think about.
+Where can non-tabular data live? It needs to be in a proper archive, that’s not an amazon webserver which has no promise of futureproofing. BDNYC currently in a mix of amazon webserver/CUNYcommons. Amelia mentioned that you need a level of security if people are allowed to upload data. Need permalinks to the data, which is a difficult problem. Perhaps the best solution is to go through the astronomy datacenters - MAST/Vizier? Doesn’t need to be a uniform solution as long as things are being stored somewhere - but we can begin to establish the connections with the databases. This is an unsolved problem that we should continue to think about.   
 
-Where can we revisit this/where do the people who we want to have using this go?
-Cool Stars 21
-Exoplanets III
-Spirit of Lyoto isn’t for several years
-OWL summer school
-ADASS
-telecons will probably get us pretty far?
-Potentially Exoclimes 
+Where can we revisit this/where do the people who we want to have using this go?   
+Cool Stars 21   
+Exoplanets III   
+Spirit of Lyoto isn’t for several years   
+OWL summer school   
+ADASS   
+telecons will probably get us pretty far?   
+Potentially Exoclimes    
 
-Kelle proposes 
-Kelle schedules a meeting with David, who is partly funded to do this, and is likely to be our lead developer
-we all schedule a telecon, where David can ask a bunch of questions
+Kelle proposes    
+Kelle schedules a meeting with David, who is partly funded to do this, and is likely to be our lead developer   
+we all schedule a telecon, where David can ask a bunch of questions   
 
 Vision is for this to just provide the data, and a package like SPLAT or private codes are for data analysis scripts etc. 
 
@@ -312,10 +300,8 @@ Exisiting infrastructure will motivate people to upload their data - but also th
 
 exiting tools - pros and cons
 
-
-
-Over lunch - think about names. Branding is important - need to make sure it’s explicitly community wide
-SIMPLE archive of directly imaged planets and BDs
-Substellar and IMaged PLanet Explorer.
-“A Simple archive of complex objects.”
+Over lunch - think about names. Branding is important - need to make sure it’s explicitly community wide   
+SIMPLE archive of directly imaged planets and BDs   
+Substellar and IMaged PLanet Explorer.   
+“A Simple archive of complex objects.”   
 
