@@ -151,7 +151,7 @@ DIVA http://cesam.lam.fr/diva/
 
 NASA Exoplanet archive for directly imaged planets [Link]
 
-* Why do we need a new one? Folks current challenges….
+Why do we need a new one? Folks current challenges
 * Want a new thing which is designed to allow more folks to ingest data from the start
 * Want something up to date, with uniform format and convention
 * Want a thing which serves all known spectra (and images) - data retrieval
@@ -170,7 +170,8 @@ NASA Exoplanet archive for directly imaged planets [Link]
 * Holdings: Find what data exists on any directly imaged object that is suspected of being a brown dwarf or planetary mass. (E.g., young M6s, all field LTY dwarfs, all directly imaged exoplanets.) 
 * Find and download images from ground-based AO projects
 * Search by distance, either spectrophotometric or astrometric, or any specific parameter (SpT, magnitudes etc.).
-* NOT SURE - TO BE DISCUSSED
+
+NOT SURE - TO BE DISCUSSED
 * A way of including model derived parameters, especially retrieval outputs like temperature pressure profiles, corner plot figures + statistics, model SED fits etc for easy comparison between models. 
 * Consistent schema to spectral files? E.g. what’s in the headers, ascii/ fits/ csv? 
 * Model derived parameters, T_eff, cloud properties, retrieval outputs.
@@ -237,29 +238,29 @@ Janis Hagelberg <Janis.Hagelberg@unige.ch>,
 Víctor Almendros <valmendros@sim.ul.pt>,
 Niall Whiteford <niallw@roe.ac.uk>
 
-We’re going to primarily just focus on data access
+We’re going to primarily just focus on data _access_
 
-The way vizier ingests data is based on how you publish the data -- we may want to e.g. allow unpublished data to be added   
-Vizier doesn’t have standard column names - SpType vs SpT, etc - do we want to have standards for this?    
-There is a list of approved descriptors - we could have a list of UCD descriptors that we recommend include.   
-HARD to maintain and we need something that can be maintained for years -- BDNYC has a collaborative workflow designed for their database.    But still needs someone to curate, merge pull requests, etc.   
-Amelia notes that one also needs someone contactable/a help desk of some sort   
-Kelle suggests there are two things - database that can be contributed to plus also a metadata standard that means people can make their own databases that talk to this one   
-Is this for science ready data or also earlier data products? - raw or published data   
-BDNYC metadata is in fields in a database. Dictionaries for allowed entries in different fields?    
-Tabular/Non-tabular data; images/spectra. Non-tabular data cannot have standards imposed   
-We are NOT making MAST, we’re making something much smaller/easier - quick and dirty. If a grad student is leaving astronomy and wants to dump 100 spectra first we should have a simple mechanism to ingest that - better to have data that’s too easy to ingest than too hard to ingest   
-We want low barrier to entry - but that requires some marking of what things a user should choose to trust - perhaps there needs to be some quality criterion, which can have some user input. Collaborative quality flags. e.g. for spectra - important to know if it’s flux calibrated  or not, and if it’s normalized to something.   
-specutils is now an active area of funded development in astropy - we should be careful to ?    
-if i am a grad student leaving the field, what do i have to upload. need a validator of some sort?    
-data files   
-ascii file w/ metadata   
-minimum requirements but with flexibility    
-ability to submit an object without all of the spectral data, so that a third party can at least note that an object exists   
-same object ID   
-out of the scope of this work for now - time series data   
-out of the scope of this work for now - x  vs y / deeper analysis   
-VOSA automatically generates a bibtex file from citation information - no excuse not to cite the correct tool   
+* The way vizier ingests data is based on how you publish the data -- we may want to e.g. allow unpublished data to be added   
+* Vizier doesn’t have standard column names - SpType vs SpT, etc - do we want to have standards for this?    
+* There is a list of approved descriptors - we could have a list of UCD descriptors that we recommend include.   
+* HARD to maintain and we need something that can be maintained for years -- BDNYC has a collaborative workflow designed for their database.    But still needs someone to curate, merge pull requests, etc.   
+* Amelia notes that one also needs someone contactable/a help desk of some sort   
+* Kelle suggests there are two things - database that can be contributed to plus also a metadata standard that means people can make their own databases that talk to this one   
+* Is this for science ready data or also earlier data products? - raw or published data   
+* BDNYC metadata is in fields in a database. Dictionaries for allowed entries in different fields?    
+* Tabular/Non-tabular data; images/spectra. Non-tabular data cannot have standards imposed   
+* We are NOT making MAST, we’re making something much smaller/easier - quick and dirty. If a grad student is leaving astronomy and wants to dump 100 spectra first we should have a simple mechanism to ingest that - better to have data that’s too easy to ingest than too hard to ingest   
+* We want low barrier to entry - but that requires some marking of what things a user should choose to trust - perhaps there needs to be some quality criterion, which can have some user input. Collaborative quality flags. e.g. for spectra - important to know if it’s flux calibrated  or not, and if it’s normalized to something.   
+* specutils is now an active area of funded development in astropy - we should be careful to ?    
+* if i am a grad student leaving the field, what do i have to upload. need a validator of some sort?    
+  * data files   
+  * ascii file w/ metadata   
+  * minimum requirements but with flexibility    
+  * ability to submit an object without all of the spectral data, so that a third party can at least note that an object exists   
+  * same object ID   
+* out of the scope of this work for now - time series data   
+* out of the scope of this work for now - x  vs y / deeper analysis   
+* VOSA automatically generates a bibtex file from citation information - no excuse not to cite the correct tool   
 
 NEXT - top three use case scenarios -- what three science cases do we want to enable.
 
