@@ -1,0 +1,7 @@
+- Update Versions table
+- Create Release on Github
+- If necessary, update SIMPLE-binary repo with new database file
+  - Creating the release auto-triggers the Generate Database action
+- Sync new file to website host. 
+  - Wait for Sunday at midnight or run manually with `sh cronjob.sh` 
+- Restart Nodes on website host
