@@ -1,6 +1,6 @@
 - Update Versions table
 - Create Release on Github
-- If necessary, update SIMPLE-binary repo with new database file
+- If necessary, update [SIMPLE-binary](https://github.com/SIMPLE-AstroDB/SIMPLE-binary) repo with new database file
   - Creating the release auto-triggers the Generate Database action
 - Sync new file to website host. 
   - Wait for Sunday at midnight or run manually with `sh cronjob.sh` 
