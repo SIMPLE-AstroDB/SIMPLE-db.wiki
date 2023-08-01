@@ -5,3 +5,4 @@
 - Sync new file to website host. 
   - Wait for Sunday at midnight or run manually with `sh cronjob.sh` 
 - Restart Application Server Nodes on website host
+- Start an instance of the app by visiting https://simple-bd-archive.org/. It may take a minute to load.
