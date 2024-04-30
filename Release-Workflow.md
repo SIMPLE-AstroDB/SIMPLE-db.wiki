@@ -2,6 +2,11 @@
 - Create Release on Github
 - If necessary, update [SIMPLE-binary](https://github.com/SIMPLE-AstroDB/SIMPLE-binary) repo with new database file
   - Creating the release auto-triggers the Generate Database action
+- Run a codespace instance from [SIMPLE-web](https://github.com/SIMPLE-AstroDB/SIMPLE-web) repo to make sure the website works with new database.
+  - The codespace takes a couple minutes to setup.
+  -  The setup script will get the latest database file.
+  -  You should only need to run this line to launch the website:
+`python -m simple_app.app_simple`
 - Sync new file to website host. 
   - Wait for Sunday at midnight or run manually with `sh cronjob.sh` from the Application Server Web SSH terminal.
   - `wget https://raw.githubusercontent.com/SIMPLE-AstroDB/SIMPLE-binary/main/SIMPLE.sqlite`
