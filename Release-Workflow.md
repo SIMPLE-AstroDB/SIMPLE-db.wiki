@@ -9,7 +9,5 @@
 `python -m simple_app.app_simple`
 - Sync new file to website host. 
   - Wait for Sunday at midnight or run manually with `sh cronjob.sh` from the Application Server Web SSH terminal.
-  - `wget https://raw.githubusercontent.com/SIMPLE-AstroDB/SIMPLE-binary/main/SIMPLE.sqlite`
-  - Beware something about a symlink
 - Restart Application Server Nodes on website host
 - Start an instance of the app by visiting https://simple-bd-archive.org/. It may take a minute to load.
