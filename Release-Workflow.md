@@ -4,7 +4,7 @@
   - Creating the release auto-triggers the Generate Database action
 - Run a codespace instance from [SIMPLE-web](https://github.com/SIMPLE-AstroDB/SIMPLE-web) repo to make sure the website works with new database.
   - The codespace takes a couple minutes to setup.
-  -  The setup script will get the latest database file.
+  -  The setup script will get the latest database file. if not, `wget https://raw.githubusercontent.com/SIMPLE-AstroDB/SIMPLE-binary/main/SIMPLE.sqlite`
   -  You should only need to run this line to launch the website:
 `python -m simple_app.app_simple`
 - Sync new file to website host. 
