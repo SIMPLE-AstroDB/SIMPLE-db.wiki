@@ -1,5 +1,11 @@
+- Figure out Version Number
+  - N.X.YYYY.m.
+    - N is for the schema
+    - X is the for `simple` package
+    - YYYY.m is for the database holdings.
 - Update Versions table
 - Create Release on Github
+  - Tag and Release same should be the same.
 - If necessary, update [SIMPLE-binary](https://github.com/SIMPLE-AstroDB/SIMPLE-binary) repo with new database file
   - Creating the release auto-triggers the Generate Database action
 - Run a codespace instance from [SIMPLE-web](https://github.com/SIMPLE-AstroDB/SIMPLE-web) repo to make sure the website works with new database.
