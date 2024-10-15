@@ -1,4 +1,4 @@
-- Figure out Version Number
+- Figure out Version Number ([#549](https://github.com/SIMPLE-AstroDB/SIMPLE-db/issues/549))
   - N.X.YYYY.m.
     - N is for the schema
     - X is the for `simple` package
