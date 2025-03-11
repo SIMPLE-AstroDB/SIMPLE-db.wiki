@@ -6,11 +6,12 @@ We are seeking highly motivated and detail-oriented students or post-Bacs with a
 * Support the development and maintenance of data ingestion pipelines
 * Monitor data ingestion processes and learn to troubleshoot any issues
 * Collaborate with the SIMPLE team to improve data ingestion workflows
-* Gain experience with version control using Git and collaborating through pull requests
+* Use GitHub to collaborate through pull requests
 
 **Qualifications:**
 * Currently pursuing computer science, data science, or a related field
 * Basic understanding of data management principles and practices
+* Experience with git and Github 
 * Familiarity with data ingestion tools and technologies is a plus
 * Exposure to SQL and Python is beneficial
 * Excellent problem-solving and analytical skills
