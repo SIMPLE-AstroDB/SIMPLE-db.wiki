@@ -25,4 +25,4 @@ We are seeking highly motivated and detail-oriented students or post-Bacs with a
 
 **Stipend:** Negotiable based on experience and need.
 
-**To Apply:** Please send an email and resume to kelle.cruz@gmail.com
+**To Apply:** Please upload a resume and cover letter to: https://www.dropbox.com/request/if1DvDN4E8FLN6K66D70. In your cover letter, discuss how this role would fit into your short and long term goals, your ideal start date, and number of hours per week you are able to commit.
