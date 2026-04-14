@@ -1,7 +1,7 @@
 - Figure out Version Number ([#549](https://github.com/SIMPLE-AstroDB/SIMPLE-db/issues/549))
   - N.X.YYYY.m.
     - N is for the schema
-    - X is the for `simple` package
+    - X is for the `simple` package
     - YYYY.m is for the database holdings.
 - Update Versions table
 - Create Release on Github
